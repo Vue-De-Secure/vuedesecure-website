@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T07:42:06.219Z",
+  "lastUpdated": "2026-12-04T20:38:16.232Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -12,7 +12,7 @@
       "id": "threat-1",
       "shortLabel": "Critical 21-Year-Old Linux Kernel",
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "hits": 24333,
+      "hits": 21033,
       "severity": "CRITICAL",
       "color": "#ef4444",
       "source": "The Hacker News",
@@ -22,55 +22,65 @@
     },
     {
       "id": "threat-2",
-      "shortLabel": "Critical vBulletin flaw lets",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "hits": 19877,
+      "shortLabel": "Critical JetBrains TeamCity flaw",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "hits": 20856,
       "severity": "CRITICAL",
       "color": "#facc15",
       "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     },
     {
       "id": "threat-3",
-      "shortLabel": "UK to Ban Hospitals",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "hits": 18224,
+      "shortLabel": "Hackers now exploiting critical",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "hits": 18627,
       "severity": "CRITICAL",
       "color": "#38bdf8",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action ",
-      "remediation": "Board/Executive: Review cyber insurance limits and immutable backup posture. Task Execution: Verify offline backup isolation, enforce phishing-resistant MFA, and validate EDR coverage across all domain controllers."
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     }
   ],
   "streamItems": [
     {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "source": "SANS ISC",
+      "time": "Live Telemetry",
+      "hits": 8257,
+      "severity": "CRITICAL",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "source": "BleepingComputer",
+      "time": "Live Telemetry",
+      "hits": 8013,
+      "severity": "CRITICAL",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
+    },
+    {
       "title": "OFFIS DCMTK (DICOM Toolkit)",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7929,
+      "hits": 7681,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which woul",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 7902,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
       "title": "Nextgen Healthcare Mirth Connect",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7859,
+      "hits": 7611,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain cre",
@@ -80,37 +90,47 @@
       "title": "WAGO OS Linux",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7583,
+      "hits": 7335,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-335-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell comm",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 7427,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+      "hits": 6950,
+      "severity": "HIGH",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "remediation": "Board/Executive: Review third-party digital trust and cryptographic supplier risk (SCRM). Task Execution: Inventory all TLS/code-signing certificates, verify root CA pinning, and automate certificate lifecycle rotation."
     },
     {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "source": "BleepingComputer",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "source": "The Hacker News",
       "time": "Live Telemetry",
-      "hits": 7016,
+      "hits": 6767,
+      "severity": "HIGH",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the ",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "source": "The Hacker News",
+      "time": "Live Telemetry",
+      "hits": 6716,
       "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action ",
+      "remediation": "Board/Executive: Review cyber insurance limits and immutable backup posture. Task Execution: Verify offline backup isolation, enforce phishing-resistant MFA, and validate EDR coverage across all domain controllers."
     },
     {
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 6883,
+      "hits": 6636,
       "severity": "CRITICAL",
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
       "summary": "<p>Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. </p> <p>This guide, developed by t",
@@ -120,30 +140,10 @@
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 6849,
+      "hits": 6602,
       "severity": "CRITICAL",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "summary": "<p>CISA has added one new vulnerability to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a class=\"Hyperlink SCXW183119198 BCX8\" href",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "source": "The Hacker News",
-      "time": "Live Telemetry",
-      "hits": 6364,
-      "severity": "CRITICAL",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (K",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "time": "Live Telemetry",
-      "hits": 5909,
-      "severity": "CRITICAL",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added two new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog<",
       "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     }
   ]
