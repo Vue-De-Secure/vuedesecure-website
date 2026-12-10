@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:53:11.450Z",
+  "lastUpdated": "2026-12-10T02:46:50.994Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -10,21 +10,21 @@
   "topThreats": [
     {
       "id": "threat-1",
-      "shortLabel": "NemesIIS flaw exposes Microsoft",
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "hits": 28590,
+      "shortLabel": "Siemens Industrial Edge Management",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "hits": 24998,
       "severity": "CRITICAL",
       "color": "#ef4444",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access an",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+      "source": "CISA Advisories",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-07-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your ",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
       "id": "threat-2",
       "shortLabel": "Microsoft Patches Critical ASPNET",
       "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "hits": 28227,
+      "hits": 24377,
       "severity": "CRITICAL",
       "color": "#facc15",
       "source": "The Hacker News",
@@ -34,117 +34,117 @@
     },
     {
       "id": "threat-3",
-      "shortLabel": "CISA Malcolm",
-      "title": "CISA Malcolm",
-      "hits": 22905,
+      "shortLabel": "NemesIIS flaw exposes Microsoft",
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "hits": 24190,
       "severity": "CRITICAL",
       "color": "#38bdf8",
-      "source": "CISA Advisories",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requi",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access an",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     }
   ],
   "streamItems": [
     {
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "source": "CISA Advisories",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 10259,
+      "hits": 10808,
       "severity": "CRITICAL",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-07-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your ",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "source": "The Hacker News",
+      "time": "Live Telemetry",
+      "hits": 10435,
+      "severity": "CRITICAL",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execu",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
       "title": "Siemens Industrial Edge",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 9104,
+      "hits": 9847,
       "severity": "CRITICAL",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-06-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "source": "SANS ISC",
+      "time": "Live Telemetry",
+      "hits": 9149,
+      "severity": "CRITICAL",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
+      "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
+    },
+    {
+      "title": "CISA Malcolm",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 8327,
+      "severity": "CRITICAL",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-02-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requi",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
       "title": "Siemens Mendix OIDC Provider",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 8302,
+      "hits": 7807,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-08-3.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an ",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 8107,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-      "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
-    },
-    {
-      "title": "Siemens Desigo CC, Siveillance Control",
+      "title": "CEFALY Connected",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7742,
+      "hits": 7420,
+      "severity": "HIGH",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-01-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to either take control of the active conne",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7323,
+      "severity": "HIGH",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-09-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>The products listed below contain a session management vulnerability that could allow a deactivated user to cont",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "source": "BleepingComputer",
+      "time": "Live Telemetry",
+      "hits": 7261,
       "severity": "CRITICAL",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-05-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the h",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
       "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
       "source": "SANS ISC",
       "time": "Live Telemetry",
-      "hits": 7742,
+      "hits": 7247,
       "severity": "CRITICAL",
       "url": "https://isc.sans.edu/diary/rss/33588",
       "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases ",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "Hitachi Energy RTU500 series CMU",
-      "source": "CISA Advisories",
-      "time": "Live Telemetry",
-      "hits": 7732,
-      "severity": "HIGH",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-342-03-2.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vu",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "source": "The Hacker News",
-      "time": "Live Telemetry",
-      "hits": 7677,
-      "severity": "CRITICAL",
-      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Ma",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "source": "The Hacker News",
-      "time": "Live Telemetry",
-      "hits": 7384,
-      "severity": "CRITICAL",
-      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's c",
-      "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
-    },
-    {
-      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 7346,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     }
   ]
 }
