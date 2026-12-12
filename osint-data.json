@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T14:41:39.919Z",
+  "lastUpdated": "2026-12-12T09:19:15.638Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -12,7 +12,7 @@
       "id": "threat-1",
       "shortLabel": "Microsoft Issues Emergency Patch",
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "hits": 24515,
+      "hits": 23965,
       "severity": "CRITICAL",
       "color": "#ef4444",
       "source": "The Hacker News",
@@ -22,65 +22,35 @@
     },
     {
       "id": "threat-2",
-      "shortLabel": "Critical Fortinet Flaw Allowing",
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "hits": 24016,
-      "severity": "CRITICAL",
-      "color": "#facc15",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. ",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
-      "id": "threat-3",
       "shortLabel": "Sunhillo Sureline",
       "title": "Sunhillo Sureline",
-      "hits": 21813,
+      "hits": 21263,
       "severity": "HIGH",
-      "color": "#38bdf8",
+      "color": "#facc15",
       "source": "CISA Advisories",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary co",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "id": "threat-3",
+      "shortLabel": "Hackers Begin Probing Microsoft",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "hits": 21088,
+      "severity": "CRITICAL",
+      "color": "#38bdf8",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     }
   ],
   "streamItems": [
     {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "source": "The Hacker News",
-      "time": "Live Telemetry",
-      "hits": 9737,
-      "severity": "CRITICAL",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabilit",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 9499,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "source": "CISA Advisories",
-      "time": "Live Telemetry",
-      "hits": 9132,
-      "severity": "CRITICAL",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "summary": "<h2><strong>Purpose</strong></h2> <p>CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-142748\" target=\"_blank\">CVE-202",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "source": "The Hacker News",
       "time": "Live Telemetry",
-      "hits": 8983,
+      "hits": 8735,
       "severity": "CRITICAL",
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellige",
@@ -90,7 +60,7 @@
       "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
       "source": "The Hacker News",
       "time": "Live Telemetry",
-      "hits": 8915,
+      "hits": 8668,
       "severity": "CRITICAL",
       "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
       "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure devel",
@@ -100,17 +70,27 @@
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
       "source": "SANS ISC",
       "time": "Live Telemetry",
-      "hits": 7898,
+      "hits": 7650,
       "severity": "CRITICAL",
       "url": "https://isc.sans.edu/diary/rss/33604",
       "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7620,
+      "severity": "CRITICAL",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "summary": "<p><strong>Update December 11, 2026</strong>:</p> <p><em>CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026.</em></p> <h2><strong>Purpose</strong></h2> <p>CISA strongly urges organi",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+    },
+    {
       "title": "Systerel S2OPC",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7853,
+      "hits": 7606,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry.</strong></p> <p>Th",
@@ -120,7 +100,7 @@
       "title": "Dynon SkyView HDX EFIS",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7737,
+      "hits": 7489,
       "severity": "HIGH",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which w",
@@ -130,21 +110,41 @@
       "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
       "source": "SANS ISC",
       "time": "Live Telemetry",
-      "hits": 7664,
+      "hits": 7416,
       "severity": "CRITICAL",
       "url": "https://isc.sans.edu/diary/rss/33592",
       "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
       "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
     },
     {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7125,
+      "severity": "HIGH",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition.</",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "source": "SANS ISC",
+      "time": "Live Telemetry",
+      "hits": 7110,
+      "severity": "HIGH",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary. &#xd;",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 7645,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+      "hits": 6923,
+      "severity": "HIGH",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     }
   ]
 }
