@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T04:13:01.957Z",
+  "lastUpdated": "2026-12-13T21:13:58.779Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -24,7 +24,7 @@
       "id": "threat-2",
       "shortLabel": "Hackers Begin Probing Microsoft",
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "hits": 18888,
+      "hits": 18338,
       "severity": "CRITICAL",
       "color": "#facc15",
       "source": "The Hacker News",
@@ -36,7 +36,7 @@
       "id": "threat-3",
       "shortLabel": "Microsoft Details ShadowWraith Windows",
       "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "hits": 17747,
+      "hits": 17197,
       "severity": "CRITICAL",
       "color": "#38bdf8",
       "source": "The Hacker News",
@@ -46,26 +46,6 @@
     }
   ],
   "streamItems": [
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "source": "The Hacker News",
-      "time": "Live Telemetry",
-      "hits": 7745,
-      "severity": "CRITICAL",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellige",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "source": "SANS ISC",
-      "time": "Live Telemetry",
-      "hits": 7650,
-      "severity": "CRITICAL",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
     {
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
       "source": "CISA Advisories",
@@ -87,6 +67,16 @@
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "source": "The Hacker News",
+      "time": "Live Telemetry",
+      "hits": 7498,
+      "severity": "CRITICAL",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellige",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
       "title": "Dynon SkyView HDX EFIS",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
@@ -97,10 +87,20 @@
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "source": "SANS ISC",
+      "time": "Live Telemetry",
+      "hits": 7403,
+      "severity": "CRITICAL",
+      "url": "https://isc.sans.edu/diary/rss/33604",
+      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
       "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
       "source": "SANS ISC",
       "time": "Live Telemetry",
-      "hits": 7416,
+      "hits": 7169,
       "severity": "CRITICAL",
       "url": "https://isc.sans.edu/diary/rss/33592",
       "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
@@ -110,7 +110,7 @@
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
       "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 7395,
+      "hits": 7147,
       "severity": "CRITICAL",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
       "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
@@ -130,7 +130,7 @@
       "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
       "source": "SANS ISC",
       "time": "Live Telemetry",
-      "hits": 7110,
+      "hits": 6863,
       "severity": "HIGH",
       "url": "https://isc.sans.edu/diary/rss/33602",
       "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary. &#xd;",
