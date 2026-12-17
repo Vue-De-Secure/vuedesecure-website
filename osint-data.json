@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T20:56:59.507Z",
+  "lastUpdated": "2026-12-17T05:29:54.400Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -24,7 +24,7 @@
       "id": "threat-2",
       "shortLabel": "Cisco warns of max",
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "hits": 24255,
+      "hits": 22605,
       "severity": "CRITICAL",
       "color": "#facc15",
       "source": "BleepingComputer",
@@ -36,7 +36,7 @@
       "id": "threat-3",
       "shortLabel": "Siemens SENTRON 7KT PAC1261",
       "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "hits": 22820,
+      "hits": 22270,
       "severity": "CRITICAL",
       "color": "#38bdf8",
       "source": "CISA Advisories",
@@ -47,44 +47,24 @@
   ],
   "streamItems": [
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 9794,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
-    },
-    {
       "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 9478,
+      "hits": 9231,
       "severity": "CRITICAL",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, a",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "Siemens Polarion",
-      "source": "CISA Advisories",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 8405,
-      "severity": "HIGH",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause de",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "Siemens COMOS",
-      "source": "CISA Advisories",
-      "time": "Live Telemetry",
-      "hits": 8335,
-      "severity": "HIGH",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could e",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+      "hits": 9052,
+      "severity": "CRITICAL",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     },
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -97,23 +77,23 @@
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
+      "title": "Siemens Polarion",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7869,
+      "hits": 8158,
       "severity": "HIGH",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-17.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause de",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "title": "Siemens COMOS",
       "source": "CISA Advisories",
       "time": "Live Telemetry",
-      "hits": 7864,
+      "hits": 8088,
       "severity": "HIGH",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic E",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could e",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
@@ -127,24 +107,44 @@
       "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     },
     {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7622,
+      "severity": "HIGH",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-17.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7617,
+      "severity": "HIGH",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic E",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Advisories",
+      "time": "Live Telemetry",
+      "hits": 7045,
+      "severity": "CRITICAL",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "summary": "<p>CISA has added 22 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-20",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+    },
+    {
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
       "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 7566,
+      "hits": 6823,
       "severity": "CRITICAL",
       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
       "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 7090,
-      "severity": "CRITICAL",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
     }
   ]
 }
