@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:22:44.732Z",
+  "lastUpdated": "2026-12-21T05:03:21.587Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -46,6 +46,16 @@
     }
   ],
   "streamItems": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "time": "Live Telemetry",
+      "hits": 8367,
+      "severity": "CRITICAL",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "remediation": "Board/Executive: Evaluate organizational exposure against NIST CSF 2.0 governance metrics. Task Execution: Verify endpoint telemetry in SIEM, apply vendor security mitigations, and cross-reference internal asset databases."
+    },
     {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "source": "The Hacker News",
@@ -130,21 +140,11 @@
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "source": "BleepingComputer",
       "time": "Live Telemetry",
-      "hits": 6277,
+      "hits": 6030,
       "severity": "CRITICAL",
       "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
       "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "remediation": "Board/Executive: Mandate immediate emergency asset sweep for exposed interfaces. Task Execution: Apply vendor patch or emergency WAF virtual patch, audit access logs for IOCs, and restrict management ports."
-    },
-    {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "source": "BleepingComputer",
-      "time": "Live Telemetry",
-      "hits": 6033,
-      "severity": "HIGH",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     }
   ]
 }
