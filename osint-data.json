@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T22:54:36.448Z",
+  "lastUpdated": "2026-12-23T05:41:47.593Z",
   "feedSources": [
     "CISA Advisories",
     "SANS ISC",
@@ -10,38 +10,38 @@
   "topThreats": [
     {
       "id": "threat-1",
-      "shortLabel": "1111 Leaves Belgium What",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
-      "hits": 22042,
-      "severity": "CRITICAL",
-      "color": "#ef4444",
-      "source": "SANS ISC",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses",
-      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
-    },
-    {
-      "id": "threat-2",
       "shortLabel": "Lantronix Inc EDS5000",
       "title": "Lantronix Inc. EDS5000",
       "hits": 21992,
       "severity": "HIGH",
-      "color": "#facc15",
+      "color": "#ef4444",
       "source": "CISA Advisories",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged ",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     },
     {
-      "id": "threat-3",
+      "id": "threat-2",
       "shortLabel": "Inductive Automation Ignition",
       "title": "Inductive Automation Ignition",
       "hits": 21787,
       "severity": "CRITICAL",
-      "color": "#38bdf8",
+      "color": "#facc15",
       "source": "CISA Advisories",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow modification of database records within the datasource acc",
+      "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
+    },
+    {
+      "id": "threat-3",
+      "shortLabel": "1111 Leaves Belgium What",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "hits": 21492,
+      "severity": "CRITICAL",
+      "color": "#38bdf8",
+      "source": "SANS ISC",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses",
       "remediation": "Board/Executive: Validate NIST CSF 2.0 / NERC CIP / 10 CFR 73.54 boundary isolation. Task Execution: Enforce unidirectional or zero-trust Purdue Model conduits, rotate boundary credentials, and monitor engineering workstation logs."
     }
   ],
